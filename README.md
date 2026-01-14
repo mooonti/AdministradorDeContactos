@@ -1,6 +1,6 @@
 Administrador de Contactos
 Este programa en Python permite gestionar contactos mediante una consola, cumpliendo con los requisitos de validación y persistencia.
-
+ 
 Funcionalidades incluidas
 Gestión en memoria: Los datos se manejan como una lista de diccionarios.
 Persistencia: Uso de un archivo plano (directorio.txt) con el carácter pipe (|) como separador.
